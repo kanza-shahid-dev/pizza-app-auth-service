@@ -5,7 +5,7 @@
   "type": "module",
   "main": "index.js",
   "scripts": {
-    "dev": "nodemon src/server.ts",
+    "dev": "nodemon --exec tsx src/server.ts",
     "test": "echo \"Error: no test specified\" && exit 1",
     "prepare": "husky"
   },
@@ -21,14 +21,17 @@
   "homepage": "https://github.com/kanza-shahid-dev/pizza-app-auth-service#readme",
   "devDependencies": {
     "@types/express": "^5.0.6",
+    "@types/http-errors": "^2.0.5",
     "@types/node": "^25.0.1",
     "dotenv": "^17.2.3",
     "husky": "^9.1.7",
     "nodemon": "^3.1.11",
-    "ts-node": "^10.9.2",
+    "tsx": "^4.21.0",
     "typescript": "^5.9.3"
   },
   "dependencies": {
-    "express": "^5.2.1"
+    "express": "^5.2.1",
+    "http-errors": "^2.0.1",
+    "winston": "^3.19.0"
   }
 }
